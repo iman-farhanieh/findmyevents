@@ -1,25 +1,37 @@
-import logo from './logo.svg';
+import React, { Fragment } from 'react';
+import { Provider } from 'react-redux';
+import store from './store';
+import SearchBar from './components/layout/SearchBar';
+import Logs from './components/logs/Logs';
+import AddBtn from './components/layout/AddBtn';
+import AddLogModal from './components/logs/AddLogModal';
+import EditLogModal from './components/logs/EditLogModal';
 import './App.css';
 
-function App() {
+const App = () => {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Provider store={store}>
+      <Fragment>
+        <nav className="navbar navbar-expand-lg navbar-dark bg-primary mb-4">
+          <div className="container">
+            <span className="navbar-brand">
+              <i className="bi bi-calendar-event me-2"></i>
+              FindMyEvents
+            </span>
+          </div>
+        </nav>
+        
+        <div className="container">
+          <SearchBar />
+          <Logs />
+          <AddBtn />
+        </div>
+
+        <AddLogModal />
+        <EditLogModal />
+      </Fragment>
+    </Provider>
   );
-}
+};
 
 export default App;

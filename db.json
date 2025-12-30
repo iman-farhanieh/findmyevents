@@ -1,0 +1,43 @@
+{
+  "logs": [
+    {
+      "id": "6ff5",
+      "title": "Test",
+      "message": "This is a test 2",
+      "category": "Music",
+      "attention": false,
+      "date": "2025-11-26T11:09:52.089Z"
+    },
+    {
+      "title": "Test 2",
+      "message": "This a test 2",
+      "category": "Sports",
+      "attention": true,
+      "id": "9a9c",
+      "date": "2025-11-26T11:10:05.446Z"
+    },
+    {
+      "id": "9c16",
+      "title": "ISK",
+      "message": "Hocky match",
+      "category": "Sports",
+      "attention": true,
+      "date": "2025-11-26T11:11:59.141Z"
+    },
+    {
+      "id": "8e48",
+      "title": "Food Festival",
+      "message": "Food festival in Gtb",
+      "category": "Food",
+      "attention": false,
+      "date": "2025-11-26T12:23:22.154Z"
+    }
+  ],
+  "techs": [
+    {
+      "id": "1",
+      "firstName": "John",
+      "lastName": "Doe"
+    }
+  ]
+}
